@@ -50,3 +50,6 @@ Contact ASF-E (<uaf-jupyterhub-asf@alaska.edu>) to discuss options for setting u
 Have questions, suggestions, or need advice? We would love to hear from you! 
 
 Email us at <uaf-jupyterhub-asf@alaska.edu>.
+
+:::{anywidget} ./cookie-warning.mjs
+:::

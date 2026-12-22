@@ -61,6 +61,8 @@ project:
         - file: release-notes/release_07-2025.md
         - file: release-notes/release_06-2026.md
     - file: citations.md
+  plugins:
+    - cookie-warning.mjs
 site:
   template: book-theme
   options: {logo_text: "ASF OpenScienceLab"}
